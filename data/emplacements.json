@@ -1,0 +1,13 @@
+[
+  {
+    "id": "oceania",
+    "nom": "Oceania – Porte de Clichy",
+    "type": "OOH",
+    "categorie": "Périphérique",
+    "ville": "Paris 17e",
+    "surface": "414 m²",
+    "format": "Toile imprimée",
+    "photo_jour": "/emplacements/oceania-jour.jpg",
+    "calibration_file": "oceania.json"
+  }
+]

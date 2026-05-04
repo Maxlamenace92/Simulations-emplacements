@@ -1,0 +1,112 @@
+{
+  "id": "oceania-porte-de-clichy",
+  "metadata": {
+    "nom": "Oceania – Porte de Clichy",
+    "type": "OOH",
+    "categorie": "Périphérique",
+    "ville": "Paris 17e",
+    "surface_totale_m2": 414,
+    "format": "Toile imprimée",
+    "calibration_date": "2026-05-04",
+    "calibre_par": "Max",
+    "version": "1.0"
+  },
+  "photo_reference": {
+    "filename": "Oceania_-_Renault_Twingo_E-Tech_1.jpg",
+    "width": 2250,
+    "height": 1500,
+    "campagne_visible": "Renault Twingo E-Tech Electrique",
+    "moment_capture": "Jour - milieu de matinée"
+  },
+  "couche_01_geometrie": {
+    "interpretation": "Zone du visuel client uniquement (le rectangle imprimé, pas la toile complète)",
+    "coins": {
+      "P1_haut_gauche": {
+        "x": 1077,
+        "y": 372
+      },
+      "P2_haut_droite": {
+        "x": 1533,
+        "y": 263
+      },
+      "P3_bas_droite": {
+        "x": 1538,
+        "y": 653
+      },
+      "P4_bas_gauche": {
+        "x": 1075,
+        "y": 669
+      }
+    },
+    "geometrie_calculee": {
+      "largeur_haut_px": 469,
+      "largeur_bas_px": 463,
+      "hauteur_gauche_px": 297,
+      "hauteur_droite_px": 390,
+      "pente_bord_superieur_pct": -23.9,
+      "ratio_largeur_hauteur": 1.36,
+      "perspective_marquee": true,
+      "angle_de_vue_estime_deg": 24
+    }
+  },
+  "couche_02_occlusions": {
+    "presentes": false,
+    "elements": [],
+    "note": "Zone propre, aucun élément ne traverse la zone publicitaire (lampadaire visible mais hors zone)"
+  },
+  "couche_03_lumiere": {
+    "azimut_deg": 120,
+    "azimut_label": "Sud-est",
+    "elevation_deg": 50,
+    "temperature_kelvin": 5500,
+    "temperature_label": "Lumière de jour neutre",
+    "diffusion": "mixte",
+    "diffusion_note": "Ciel partiellement nuageux, ombres adoucies",
+    "validee_par_admin": true
+  },
+  "couche_04_surface": {
+    "type": "toile_tendue_pvc",
+    "type_label": "Toile mesh PVC tendue sur échafaudage",
+    "reflectivite": 0.15,
+    "reflectivite_label": "Faible (mat)",
+    "grain": "leger_maillage",
+    "transparence": "opaque",
+    "epaisseur_estimee_cm": 30,
+    "epaisseur_note": "Échafaudage porteur"
+  },
+  "couche_05_profondeur": {
+    "plan": "plat_parallele_facade",
+    "courbure": "aucune",
+    "retrait_cm": 30,
+    "derriere_vitre": false,
+    "ombre_portee": "legere_sur_bords",
+    "ombre_portee_note": "Épaisseur de l'échafaudage crée une ombre fine à conserver"
+  },
+  "couche_06_contexte": {
+    "heure_capture": "matinee_10h_11h",
+    "saison": "printemps_debut_ete",
+    "meteo": "beau_temps_voile",
+    "variantes_disponibles": [
+      "jour"
+    ],
+    "variantes_a_capturer": [
+      "nuit"
+    ]
+  },
+  "couche_07_semantique": {
+    "description": "Toile publicitaire grand format de 414 m² installée sur la façade pignon d'un immeuble haussmannien parisien, donnant directement sur la sortie autoroutière A1 / Périphérique Nord à hauteur de la Porte de Clichy. La façade support est en bardage marbre blanc-gris veiné. L'environnement immédiat mêle architecture années 70 (immeubles vitrés en arrière-plan) et résidentiel haussmannien classique en briques rouges (à droite). Vue prise depuis la chaussée du périphérique en mouvement, angle bas-gauche, perspective à 24°. Audience captive en voiture, passage à 50-70 km/h, temps de regard < 3 secondes. Ambiance urbaine dense, infrastructure routière au premier plan, ciel parisien dégagé.",
+    "tags_audience": [
+      "automobilistes",
+      "captive",
+      "trafic_dense",
+      "passage_rapide"
+    ],
+    "tags_environnement": [
+      "urbain",
+      "peripherique",
+      "haussmannien",
+      "annees_70",
+      "marbre"
+    ]
+  }
+}
